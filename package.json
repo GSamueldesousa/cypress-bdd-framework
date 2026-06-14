@@ -1,0 +1,27 @@
+{
+  "name": "cypress-bdd-framework",
+  "version": "1.0.0",
+  "description": "Framework de automação com Cypress + Cucumber + JavaScript",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:web": "cypress run --spec 'cypress/e2e/features/web_challenge.feature'",
+    "cy:run:api": "cypress run --spec 'cypress/e2e/features/api_challenge.feature'",
+    "cy:run:headed": "cypress run --headed",
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "@babel/preset-env": "^7.24.0",
+    "@badeball/cypress-cucumber-preprocessor": "^20.1.2",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "@cypress/webpack-preprocessor": "^6.0.2",
+    "babel-loader": "^9.1.3",
+    "cypress": "^13.6.0",
+    "webpack": "^5.90.0"
+  },
+  "cypress-cucumber-preprocessor": {
+    "nonGlobalStepDefinitions": false,
+    "stepDefinitions": "cypress/e2e/step_definitions/**/*.js"
+  }
+}
